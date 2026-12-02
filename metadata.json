@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "Shop Beyond Ordinary — Curated luxury fashion, timepieces, acoustics, leather goods, and contemporary living essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
